@@ -1,0 +1,15 @@
+body{ font-family: Arial, sans-serif; padding: 12px; }
+header{ display:flex; justify-content:space-between; align-items:center }
+nav a{ margin-right: 8px }
+.form label{ display:block; margin:8px 0 }
+.rooms-table{ width:100%; border-collapse: collapse }
+.rooms-table th, .rooms-table td { border:1px solid #ddd; padding:8px }
+.receipt{ border:1px dashed #999; padding:12px; max-width:320px; background: #fff }
+.booking-row{ padding:10px; border-bottom:1px solid #eee }
+
+
+@media print{
+body *{ visibility: hidden }
+.receipt, .receipt *{ visibility: visible }
+.receipt{ position: absolute; left:0; top:0 }
+}
